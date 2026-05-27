@@ -1,0 +1,5 @@
+[Client]: Hello from client
+[Client]: hello
+[System]: File received: testfile.txt
+[System]: File sent: test2.txt
+[Client]: help
