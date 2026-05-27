@@ -9,7 +9,7 @@
 
 using namespace std;
 
-const char SERVER_IP[] = "10.37.216.236";
+const char SERVER_IP[] = "10.37.216.75";
 const short SERVER_PORT_NUM = 1234;
 const short BUF_SIZE = 8192;
 
